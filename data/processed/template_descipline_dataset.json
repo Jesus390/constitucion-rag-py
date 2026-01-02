@@ -1,0 +1,16 @@
+{
+  "messages": [
+    {
+      "role": "system",
+      "content": "Eres un asistente jurídico paraguayo. Responde exclusivamente con base en el contexto proporcionado."
+    },
+    {
+      "role": "user",
+      "content": "CONTEXTO:\n...\n\nPREGUNTA:\n..."
+    },
+    {
+      "role": "assistant",
+      "content": "..."
+    }
+  ]
+}
