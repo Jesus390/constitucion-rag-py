@@ -1,3 +1,7 @@
+# Vectorstore artifacts
+data/vectorstore/*.faiss
+data/vectorstore/*.pkl
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
